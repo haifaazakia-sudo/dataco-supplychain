@@ -1,0 +1,29 @@
+[
+  {
+    "model":"Baseline mayoritas",
+    "accuracy":0.5744833068,
+    "precision_late":0.5744833068,
+    "recall_late":1.0,
+    "f1_late":0.7297420104,
+    "roc_auc":0.5,
+    "average_precision":0.5744833068
+  },
+  {
+    "model":"Regresi Logistik",
+    "accuracy":0.6953100159,
+    "precision_late":0.8883295195,
+    "recall_late":0.5371523454,
+    "f1_late":0.6694834871,
+    "roc_auc":0.7497176701,
+    "average_precision":0.8403322893
+  },
+  {
+    "model":"Random Forest",
+    "accuracy":0.7251192369,
+    "precision_late":0.8956539996,
+    "recall_late":0.5902864259,
+    "f1_late":0.7115929942,
+    "roc_auc":0.7769230787,
+    "average_precision":0.8576845072
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "random_state": 42,
+  "unit_of_analysis": "one row per Order Id",
+  "target": "is_late = 1 when Delivery Status == Late delivery; canceled orders excluded",
+  "feature_columns": [
+    "shipping_mode",
+    "market",
+    "customer_segment",
+    "order_hour",
+    "order_weekday",
+    "order_month",
+    "days_scheduled",
+    "sales_total",
+    "order_quantity",
+    "item_count"
+  ],
+  "forbidden_columns": [
+    "days_real",
+    "delivery_status",
+    "late_risk_source",
+    "shipping_dt",
+    "Days for shipping (real)",
+    "Delivery Status",
+    "Late_delivery_risk"
+  ],
+  "split": "chronological 80% train / 20% test after sorting by order_dt then Order Id",
+  "train_start": "2015-01-01 00:00:00",
+  "train_end": "2017-07-10 00:17:00",
+  "test_start": "2017-07-10 00:38:00",
+  "test_end": "2018-01-31 23:38:00",
+  "train_n": 50317,
+  "test_n": 12580,
+  "threshold": 0.5,
+  "model": "RandomForestClassifier n_estimators=120 min_samples_leaf=8 max_depth=14 class_weight=balanced_subsample"
+}
